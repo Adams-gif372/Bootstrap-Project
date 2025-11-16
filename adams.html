@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adams Logistics Company</title>
+    <link rel="stylesheet" href="static/css/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#home">ADAMS LOGISTICS COMPANY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div id="mynav" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link active">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link active">Services</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section-->
+    <div id="home" class="pt-5">
+        
+        <!--carousel-->
+        <div id="mycarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="static/images/logistic image1.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="static/images/carousel image3.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="static/images/logistic image2.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="container my-5 pt-5">
+        <h2 class="fw-bold text-center text-primary mb-4">ABOUT US</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3 class="text-success fw-semibold">OUR HISTORY</h3>
+                <p>Founded in 2015, our logistics company began with a mission to simplify transportation and supply chain management across East Africa. Today, we deliver seamless, reliable, and technology-driven logistics solutions to businesses worldwide.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="static/images/logistic image1.jpg" alt="About Adams Logistics" class="rounded w-100">
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div id="services" class="container my-5 pt-5">
+        <h2 class="fw-bold text-center text-primary mb-4">OUR SERVICES</h2>
+        <div class="row">
+            <!-- Service 1 -->
+            <div class="col-md-4 mb-3">
+                <div class="card shadow h-100">
+                    <img src="static/images/logistic image1.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Transportation</h5>
+                        <p class="card-text">Comprehensive transport solutions for bulk goods, equipment, and commercial supplies.</p>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#mymodal">Learn more</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-4 mb-3">
+                <div class="card shadow h-100">
+                    <img src="static/images/logistic image2.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Storage</h5>
+                        <p class="card-text">Secure flexible storage solutions to keep your goods safe and ready for delivery.</p>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#mymodal">Learn more</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-4 mb-3">
+                <div class="card shadow h-100">
+                    <img src="static/images/carousel image3.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Warehousing</h5>
+                        <p class="card-text">We offer warehousing options with inventory tracking, packaging, and delivery management.</p>
+                        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#mymodal">Learn more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="container my-5 pt-5">
+        <h2 class="fw-bold text-center text-primary mb-4">CONTACT US</h2>
+        <div class="row">
+            <div class="col-md-6 mx-auto">
+                <form>
+                    <div class="mb-3">
+                        <label for="fname" class="form-label">Full Name</label>
+                        <input type="text" id="fname" name="fname" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="msg" class="form-label">Message</label>
+                        <textarea id="msg" class="form-control"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+<footer class="bg-success text-white text-center">
+    <p>Adams Logistics</p>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <!--company info-->
+                <h5 class="fw-bold">Adams Logistics Company</h5>
+                <p>We are a logistics company and we provide quality services to our customers</p>
+            </div>
+            <!--column 2-->
+            <div class="col-md-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+                    <li><a href="#services" class="text-white text-decoration-none">Services</a></li>
+                    <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+              <!--column 3-->
+            <div class="col-md-4">
+                <h5 class="fw-bold">Contact Us</h5>
+                
+        <a href="https://www.linkedin.com/in/peteradamssikali" target="_blank">
+            <i class="fa-brands fa-linkedin" style="color: #3066c5;"></i>
+        </a>
+        <a href="https://www.facebook.com/vencill.adams.7" target="_blank">
+            <i class="fa-brands fa-facebook" style="color: #112240;"></i>
+        </a>
+        <a href="https://www.instagram.com/adams_.s?igsh=MTI3amE0ZmtlOXIq&utm_source=ig_contact_invite" target="_blank">
+            <i class="fa-brands fa-instagram" style="color: #0a1529;"></i>
+        </a>
+            </div>
+            
+            <div class="text-center p-3">
+                <p>&copy; 2025 Adams Logistics Company. All Rights Reserved</p>
+                     </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="static/js/js/bootstrap.min.js"></script>
+</body>
+</html>
